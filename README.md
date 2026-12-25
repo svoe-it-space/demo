@@ -1,6 +1,4 @@
-# Шаблон особистого сайту
+# Приклад сайту учасника
 
-Натисніть **Use this template**, виберіть власника **svoe-it-space** і назвіть репозиторій так,
-як має називатися ваша адреса: `назва.svoeit.space`.
-
-Покрокова інструкція: https://svoeit.space/course-personal-website/#publish
+https://demo.svoeit.space/ показує, який сайт можна зробити на курсі [«Власний сайт»](https://course-personal-website.svoeit.space/).
+Керамістка та її роботи вигадані. Фото з Pexels, авторів указано внизу сторінки.

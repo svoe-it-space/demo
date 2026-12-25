@@ -3,34 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ваше імʼя</title>
-  <meta name="description" content="Коротко про вас: чим займаєтесь і як звʼязатися.">
+  <title>Олена Глинка: посуд ручної роботи (приклад сайту)</title>
+  <meta name="description" content="Приклад сайту з курсу Svoe: сторінка вигаданої керамістки з роботами, умовами замовлення та контактом.">
+  <meta name="robots" content="noindex">
   <link rel="canonical" href="__SITE_URL__/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ваше імʼя">
-  <meta property="og:description" content="Коротко про вас: чим займаєтесь і як звʼязатися.">
+  <meta property="og:title" content="Олена Глинка: посуд ручної роботи (приклад сайту)">
+  <meta property="og:description" content="Приклад сайту, який можна зробити на курсі Svoe.">
   <meta property="og:url" content="__SITE_URL__/">
+  <meta property="og:image" content="https://images.pexels.com/photos/4466240/pexels-photo-4466240.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=627&amp;w=1200">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main>
-    <h1>Ваше імʼя</h1>
-    <p>Тут буде кілька слів про вас.</p>
+  <p class="notice">Це приклад із курсу. Олена вигадана, а <a href="https://course-personal-website.svoeit.space/">зробити такий сайт</a> можете ви.</p>
 
-    <section id="contact" hidden>
-      <h2>Напишіть мені</h2>
-      <form id="contact-form">
-        <label>Імʼя <input name="name" required maxlength="80" autocomplete="name"></label>
-        <label>Email <input name="email" type="email" required maxlength="120" autocomplete="email"></label>
-        <label>Повідомлення <textarea name="message" required maxlength="2000" rows="5"></textarea></label>
-        <label class="trap" aria-hidden="true">Не заповнюйте <input name="website" tabindex="-1" autocomplete="off"></label>
-        <p><small>Імʼя та email потрібні лише для відповіді вам.</small></p>
-        <button type="submit">Надіслати</button>
-        <p id="status" role="status"></p>
-      </form>
+  <header class="top">
+    <a class="logo" href="./">Олена Глинка</a>
+    <nav aria-label="Розділи">
+      <a href="#roboty">Роботи</a>
+      <a href="#zamovyty">Як замовити</a>
+      <a href="#kontakt">Контакт</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Посуд, який хочеться брати щодня</h1>
+      <p>Роблю чашки, миски й тарілки на замовлення. Кожну річ ліплю та глазурую сама.</p>
+      <p><a class="button" href="#kontakt">Обговорити замовлення</a></p>
+      <img src="https://images.pexels.com/photos/18486387/pexels-photo-18486387.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=700&amp;w=1400" alt="Руки в глині формують край миски на гончарному крузі" width="1400" height="700">
+    </section>
+
+    <section id="roboty">
+      <h2>Роботи</h2>
+      <article class="work">
+        <img src="https://images.pexels.com/photos/4466240/pexels-photo-4466240.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=600&amp;w=900" alt="Дві білі чашки з візерунком стоять на столі біля рослини" width="900" height="600" loading="lazy">
+        <div>
+          <h3>Чашки для двох</h3>
+          <p>Просили пару, де чашки різні, але видно, що вони разом. Форма однакова, а візерунок у кожної свій.</p>
+        </div>
+      </article>
+      <article class="work">
+        <img src="https://images.pexels.com/photos/6739219/pexels-photo-6739219.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=600&amp;w=900" alt="Шість світлих мисок із мармуровими розводами на деревʼяному столі" width="900" height="600" loading="lazy">
+        <div>
+          <h3>Миски з розводами</h3>
+          <p>Потрібен був набір на шістьох, щоб кожен упізнавав свою миску. Змішала дві глини, тому розводи ніде не повторюються.</p>
+        </div>
+      </article>
+      <article class="work">
+        <img src="https://images.pexels.com/photos/4830752/pexels-photo-4830752.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=600&amp;w=900" alt="Чотири неглазуровані чашки рожевуватого кольору, вид згори" width="900" height="600" loading="lazy">
+        <div>
+          <h3>Чашки, що лягають у долоню</h3>
+          <p>Замовниця хотіла ручку, за яку зручно тримати всією рукою. Зробила три проби, четверта підійшла.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="zamovyty">
+      <h2>Як замовити</h2>
+      <ol>
+        <li>Напишіть, що хочете: річ, кількість, для кого.</li>
+        <li>Я надішлю ескіз і назву ціну.</li>
+        <li>Коли все підходить, ліплю, випалюю та глазурую. Це займає близько місяця.</li>
+        <li>Забираєте в майстерні або надсилаю поштою.</li>
+      </ol>
+      <p>Не беруся за великі вази та посуд із чужими логотипами.</p>
+    </section>
+
+    <section id="pro-mene">
+      <h2>Про мене</h2>
+      <p>Почала з вечірніх занять після роботи в бухгалтерії, а тепер у мене своя маленька майстерня. Найбільше люблю речі, якими користуються, а не бережуть для гостей.</p>
+    </section>
+
+    <section id="kontakt" class="contact">
+      <h2>Контакт</h2>
+      <p>На справжньому сайті тут форма: імʼя, пошта й повідомлення. Її додають на кроці 7 курсу, тож відвідувачі пишуть прямо зі сторінки.</p>
+      <p><a class="button" href="https://course-personal-website.svoeit.space/#firebase">Подивитися, як це роблять</a></p>
     </section>
   </main>
-  <script type="module" src="js/contact.js"></script>
+
+  <footer>
+    <p>Олена, її роботи та історія вигадані для прикладу. Фото з Pexels: <a href="https://www.pexels.com/@igovar-igovar-3000547">igovar igovar</a>, <a href="https://www.pexels.com/@karola-g">kaboompics</a>, <a href="https://www.pexels.com/@cottonbro">cottonbro studio</a>, <a href="https://www.pexels.com/@dreamcatchlight">Diana Light</a>.</p>
+  </footer>
 </body>
 </html>

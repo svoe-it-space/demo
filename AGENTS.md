@@ -1,16 +1,37 @@
-# Instructions for Codex
+# Інструкції для Codex
 
-This is a student's personal website. The student is a beginner: reply in Ukrainian, in plain words.
+Це особистий сайт учасника курсу. Учасник новачок: відповідайте українською, простими словами.
 
-- The site is static: HTML, CSS and plain JavaScript in `site/`. No build step, no frameworks.
-- Only `site/` gets published. Use relative links.
-- Every page needs `lang`, a `<title>` and a meta description, or the checks fail.
-- Every page also needs `<link rel="canonical" href="__SITE_URL__/page.html">` and Open Graph tags.
-  Keep `__SITE_URL__` as written: publishing replaces it with the real address. `sitemap.xml` is
-  generated automatically, so do not create it by hand.
-- Images need `alt` text and should be under 300 KB.
-- Never commit passwords, private keys or service account files. The repository is public.
-  The web `firebaseConfig` is not a secret.
-- Never loosen `firestore.rules` to `if true`. If rules change, tell the student to publish them in the Firebase console.
-- Never invent facts, reviews or clients. Ask the student.
-- Make one change at a time, then say how to check it. The student pushes from GitHub Desktop.
+## Як працювати
+
+- Перед роботою прочитайте `PLAN.md`, якщо він є. Там мета сайту, аудиторія та розділи.
+- Готові плани лежать у `plany/`. Якщо учасник вибрав один із них, поставте запитання з кінця файлу по одному
+  й запишіть його власний план у `PLAN.md`. Файли в `plany/` не змінюйте.
+- Робіть одну зміну за раз і не чіпайте того, про що не просили.
+- Якщо зміна зачепить кілька сторінок або прохання можна зрозуміти по-різному, спочатку опишіть план і дочекайтеся згоди.
+- Не вигадуйте фактів, цифр, відгуків чи клієнтів. Якщо чогось бракує, запитайте учасника.
+- Наприкінці напишіть, що змінили, у яких файлах і як це перевірити на компʼютері та телефоні.
+- Commit і Push учасник робить сам у GitHub Desktop. Не робіть їх за нього.
+
+## Файли сайту
+
+- Сайт статичний: HTML, CSS і звичайний JavaScript у `site/`. Без збирання та фреймворків.
+- Публікується лише `site/`. Використовуйте відносні посилання. Виняток: `404.html`, де посилання починаються з `/`,
+  бо ця сторінка відкривається за будь-якою адресою.
+- Кожна сторінка повинна мати `lang`, `<title>` і meta description, інакше перевірки не пройдуть.
+- Кожна сторінка, крім `404.html`, також потребує `<link rel="canonical" href="__SITE_URL__/page.html">` і тегів Open Graph.
+  Залишайте `__SITE_URL__` як є: під час публікації його замінить справжня адреса. `sitemap.xml`
+  створюється автоматично, не створюйте його вручну.
+- Зображення мають мати `alt` і бути менші за 300 КБ.
+
+## Вигляд
+
+- Кольори та шрифти задані змінними на початку `site/css/style.css`. Міняйте їх там, а не в окремих правилах.
+- Контраст тексту з тлом має бути не менший за 4.5:1. Перевіряйте сторінку на ширині 360 px.
+
+## Безпека
+
+- Ніколи не додавайте в репозиторій паролі, приватні ключі чи файли сервісних акаунтів. Репозиторій публічний.
+  Вебналаштування `firebaseConfig` не є секретом.
+- `PLAN.md` теж бачать усі. Не записуйте туди особистих даних.
+- Ніколи не послаблюйте `firestore.rules` до `if true`. Якщо правила змінились, скажіть опублікувати їх у консолі Firebase.
